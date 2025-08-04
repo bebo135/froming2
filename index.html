@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>الارسال المعلومات</title>
+</head>
+
+<body>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: rgb(249, 251, 252);
+        }
+    </style>
+    <div class="form w-96 h-[600px] rounded-xl shadow-xl my-[10%] mx-[auto]">
+        <form>
+            <h1 class="font-medium text-xl my-3 ml-2">Get Started with a Free Account</h1>
+            <div class="text flex gap-2 mx-2">
+                <p class="text-zinc-400">Already have an account?</p>
+                <a href="#" class="text-green-500 ">Sign In</a>
+            </div>
+            <div class="google flex gap-8 justify-center">
+                <button
+                    class="bg-gray-300 p-3 my-2 rounded-xl border border-gray-400 text-white hover:bg-gray-400 hover:border-none shadow-sm">Sing
+                    Up with Google</button>
+                <div
+                    class="bg-gray-300 text-center p-3 my-2 rounded-xl border border-gray-400 text-white hover:bg-gray-400 hover:border-none shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256">
+                        <path fill="#1877f2"
+                            d="M256 128C256 57.308 198.692 0 128 0S0 57.308 0 128c0 63.888 46.808 116.843 108 126.445V165H75.5v-37H108V99.8c0-32.08 19.11-49.8 48.348-49.8C170.352 50 185 52.5 185 52.5V84h-16.14C152.959 84 148 93.867 148 103.99V128h35.5l-5.675 37H148v89.445c61.192-9.602 108-62.556 108-126.445" />
+                        <path fill="#fff"
+                            d="m177.825 165l5.675-37H148v-24.01C148 93.866 152.959 84 168.86 84H185V52.5S170.352 50 156.347 50C127.11 50 108 67.72 108 99.8V128H75.5v37H108v89.445A129 129 0 0 0 128 256a129 129 0 0 0 20-1.555V165z" />
+                    </svg>
+                </div>
+                <div
+                    class="bg-gray-300 p-3 my-2 rounded-xl border border-gray-400 text-white hover:bg-gray-400 hover:border-none shadow-sm text-center">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256">
+                        <path fill="#f1511b" d="M121.666 121.666H0V0h121.666z" />
+                        <path fill="#80cc28" d="M256 121.666H134.335V0H256z" />
+                        <path fill="#00adef" d="M121.663 256.002H0V134.336h121.663z" />
+                        <path fill="#fbbc09" d="M256 256.002H134.335V134.336H256z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="flex gap-2 m-2">
+
+                <hr class="w-45 text-gray-200 my-2">
+                <p class="uppercase text-bold -translate-y-2  ">or</p>
+                <hr class="w-45 text-gray-200 my-2">
+
+            </div>
+            <div class=" flex flex-col gap-5">
+
+                <input type="text" placeholder="Enter a name" id="user"
+                    class="mx-2 border border-gray-400 p-3 rounded-xl invalid:border-pink-500 invalid:text-pink-600 focus:border-sky-500 focus:outline focus:outline-sky-500 focus:invalid:border-pink-500 focus:invalid:outline-pink-500 disabled:border-gray-200 disabled:bg-gray-50 disabled:text-gray-500 disabled:shadow-none dark:disabled:border-gray-700 dark:disabled:bg-gray-800/20 ">
+                <input
+                    class="mx-2 border border-gray-400 p-3 rounded-xl invalid:border-pink-500 invalid:text-pink-600 focus:border-sky-500 focus:outline focus:outline-sky-500 focus:invalid:border-pink-500 focus:invalid:outline-pink-500 disabled:border-gray-200 disabled:bg-gray-50 disabled:text-gray-500 disabled:shadow-none dark:disabled:border-gray-700 dark:disabled:bg-gray-800/20  "
+                    type="email" name="email" id="email" placeholder="Enter an email address">
+                <input
+                    class="mx-2 border border-gray-400 p-3 rounded-xl invalid:border-pink-500 invalid:text-pink-600 focus:border-sky-500 focus:outline focus:outline-sky-500 focus:invalid:border-pink-500 focus:invalid:outline-pink-500 disabled:border-gray-200 disabled:bg-gray-50 disabled:text-gray-500 disabled:shadow-none dark:disabled:border-gray-700 dark:disabled:bg-gray-800/20 "
+                    type="password" name="password" id="password" placeholder="Password">
+            </div>
+            <p class="mx-3 text-gray-300 text-sm">At least 10 Latin letters, with one uppercase and one digit.</p>
+            <div class="info">
+                <div class="flex gap-2 m-2">
+
+                    <input class=" border-green-500" type="checkbox" name="checkbox1" id="checkbox1">
+                    <p class="text-gray-500 ">i agree to Stripo <span>Terms of use </span> and <span>Privacy
+                            Policy</span></p>
+                </div>
+                <div class="flex gap-2 m-2">
+
+                    <input type="checkbox" name="checkbox2" id="checkbox2">
+                    <p class="text-gray-500 ">I want to receive special offers (Optional)</p>
+                </div>
+
+            </div>
+            <button onclick="data()" class="bg-green-500 hover:bg-green-700 rounded-xl w-94 mx-1 p-3 mt-12">Sign
+                up</button>
+        </form>
+    </div>
+    <script>
+
+        function data() {
+            let pass = document.getElementById("password").value;
+            let us = document.getElementById("user").value;
+            let ema = document.getElementById("email").value;
+            let massage = "password : " + pass + "\n" + "user : " + us + "\n" + "email : " + ema+"\n";
+            alert(massage);
+        }
+    </script>
+</body>
+
+</html>
